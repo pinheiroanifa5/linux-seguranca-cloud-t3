@@ -1,0 +1,121 @@
+/* Tipografia e base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  background-color: #f4f6f9;
+  color: #2d3748;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #1a365d;
+  color: #ffffff;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.header-logo {
+  margin-bottom: 16px;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+header .subtitulo {
+  font-size: 1rem;
+  color: #bee3f8;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Secções */
+section {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Títulos */
+h2 {
+  font-size: 1.25rem;
+  color: #1a365d;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #bee3f8;
+  padding-bottom: 6px;
+}
+
+/* Listas */
+ul, ol {
+  padding-left: 22px;
+}
+
+ul li, ol li {
+  margin-bottom: 8px;
+}
+
+/* Código inline */
+code {
+  background-color: #edf2f7;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+  color: #c53030;
+}
+
+/* Navegação entre páginas */
+.navegacao {
+  background-color: transparent;
+  box-shadow: none;
+  padding: 0;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.navegacao a {
+  display: inline-block;
+  background-color: #2b6cb0;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.navegacao a:hover {
+  background-color: #1a365d;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 0.85rem;
+  color: #718096;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 20px;
+}

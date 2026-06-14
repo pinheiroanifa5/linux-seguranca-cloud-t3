@@ -1,0 +1,98 @@
+============================================================
+  COMANDOS UTILIZADOS - TOPICO 03
+  Atividade: Publicação de serviço web em Linux
+  Nível: 2 - Intermédio | Rota: Nginx
+============================================================
+
+--- PREPARAÇÃO DO AMBIENTE ---
+
+# Aceder à pasta do repositório do módulo
+cd ~/linux-seguranca-cloud
+
+# Criar estrutura de pastas da atividade
+mkdir -p topico-03/atividade-individual/site
+mkdir -p topico-03/atividade-individual/evidencias
+
+# Criar ficheiros de documentação
+touch topico-03/atividade-individual/comandos.txt
+touch topico-03/atividade-individual/publicacao.md
+touch topico-03/atividade-individual/validacao.md
+touch topico-03/atividade-individual/README.md
+
+# Verificar a estrutura criada
+ls -l topico-03/atividade-individual/
+
+--- CRIAÇÃO DOS FICHEIROS DO SITE ---
+
+# Criar os ficheiros web na pasta site
+touch topico-03/atividade-individual/site/index.html
+touch topico-03/atividade-individual/site/sobre.html
+touch topico-03/atividade-individual/site/style.css
+
+--- INSTALAÇÃO E CONFIGURAÇÃO DO NGINX ---
+
+# Atualizar lista de pacotes
+sudo apt update
+
+# Instalar o Nginx
+sudo apt install nginx -y
+
+# Verificar se o Nginx está em execução
+sudo systemctl status nginx
+
+# Iniciar o Nginx (se necessário)
+sudo systemctl start nginx
+
+# Ativar início automático do Nginx
+sudo systemctl enable nginx
+
+--- PUBLICAÇÃO DO SITE ---
+
+# Criar pasta de publicação para o tópico 3
+sudo mkdir -p /var/www/html/topico-03
+
+# Copiar os ficheiros do site para o diretório de publicação
+sudo cp topico-03/atividade-individual/site/index.html /var/www/html/topico-03/
+sudo cp topico-03/atividade-individual/site/sobre.html /var/www/html/topico-03/
+sudo cp topico-03/atividade-individual/site/style.css  /var/www/html/topico-03/
+
+# Alternativa: copiar toda a pasta de uma vez
+sudo cp -r topico-03/atividade-individual/site/* /var/www/html/topico-03/
+
+# Atribuir o proprietário correto aos ficheiros publicados
+sudo chown -R www-data:www-data /var/www/html/topico-03/
+
+# Definir permissões corretas
+sudo chmod -R 755 /var/www/html/topico-03/
+
+# Verificar os ficheiros publicados
+ls -l /var/www/html/topico-03/
+
+--- VALIDAÇÃO ---
+
+# Testar com curl (página inicial)
+curl http://localhost/topico-03/
+
+# Testar com curl (página sobre)
+curl http://localhost/topico-03/sobre.html
+
+# Testar a resposta HTTP (código de estado)
+curl -I http://localhost/topico-03/
+
+--- GIT E GITHUB ---
+
+# Verificar estado do repositório
+git status
+
+# Adicionar todos os ficheiros ao controlo de versão
+git add .
+
+# Criar commit com mensagem clara
+git commit -m "Adiciona atividade individual do topico 03"
+
+# Enviar para o GitHub
+git push
+
+============================================================
+  FIM DOS COMANDOS
+============================================================

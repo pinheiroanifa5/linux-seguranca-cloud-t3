@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" width="220" height="70">
+  <polygon points="10,5 210,5 200,65 0,65" fill="#1a3a6b"/>
+  <g fill="none" stroke="white" stroke-width="3" stroke-linejoin="round" opacity="0.9">
+    <polyline points="14,42 22,50 14,58"/>
+    <polyline points="22,42 30,50 22,58"/>
+    <polyline points="30,42 38,50 30,58"/>
+  </g>
+  <text x="44" y="38" font-family="Arial Black, Impact, sans-serif" font-size="26" font-weight="900" font-style="italic" fill="white">Skodji</text>
+  <text x="118" y="38" font-family="Arial Black, Impact, sans-serif" font-size="26" font-weight="900" font-style="italic" fill="#4db8ff">Digital</text>
+</svg>
